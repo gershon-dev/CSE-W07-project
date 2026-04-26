@@ -1,0 +1,70 @@
+Student Project Report
+CSE 111 - E-Commerce Inventory and Sales Management System
+
+=============================================================================
+            Time Spent
+   Date       (hours)   Description of Work
+----------  ----------  ------------------------------------------------------
+2024-01-08      2.0     Researched inventory management systems and watched 
+                        Python tutorial videos on data structures and file 
+                        handling for business applications
+
+2024-01-10      1.5     Designed program structure and drew flowcharts for 
+                        main menu system and function relationships; created 
+                        function specifications document
+
+2024-01-12      3.0     Wrote core calculation functions: calculate_total_price,
+                        calculate_profit_margin, check_low_stock, apply_discount,
+                        and calculate_sales_tax with proper documentation
+
+2024-01-14      2.5     Implemented data management functions: find_product_by_id,
+                        calculate_inventory_value, and filter_products_by_category;
+                        tested basic functionality
+
+2024-01-16      2.0     Developed advanced analytics functions: 
+                        get_top_selling_products and calculate_revenue_for_period
+                        with datetime handling
+
+2024-01-18      3.5     Created complete test suite in test_inventory_sales.py
+                        with comprehensive test cases for all 10 functions;
+                        wrote run_tests.py for pytest-free testing
+
+2024-01-20      2.0     Built user interface functions: display_menu, 
+                        get_user_choice, load_sample_data, and report display
+                        functions with formatted output
+
+2024-01-22      1.5     Implemented main program loop and integrated all 
+                        components; added sample data for demonstration purposes
+
+2024-01-24      2.0     Debugged edge cases in profit margin calculation (zero
+                        cost handling) and date range filtering; fixed rounding
+                        issues in financial calculations
+
+2024-01-26      1.0     Ran all tests and verified 100% pass rate; refined
+                        test assertions and added additional edge case tests
+
+2024-01-28      1.5     Added comprehensive docstrings to all functions; 
+                        improved code comments and formatting for readability
+
+2024-01-30      0.5     Final testing and code review; verified program meets
+                        all assignment requirements and follows Python best
+                        practices
+
+----------  ----------  ------------------------------------------------------
+  TOTAL       23.0     Hours
+=============================================================================
+
+Project Summary:
+This E-Commerce Inventory and Sales Management System demonstrates proficiency
+in Python programming through the implementation of 10+ custom functions that
+handle business calculations, data management, and user interaction. The 
+program includes comprehensive testing with 100% test coverage and provides
+a functional menu-driven interface for inventory management operations.
+
+Key accomplishments:
+- Implemented 10 core business logic functions with full documentation
+- Created comprehensive test suite with 10 test functions covering all scenarios
+- Designed user-friendly menu interface with formatted reports
+- Handled edge cases and data validation throughout the program
+- Achieved 100% test pass rate with proper error handling
+
